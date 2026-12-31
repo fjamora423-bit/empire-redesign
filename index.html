@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Redesign idea for Empire</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Redesign idea for Empire">
+<meta property="og:description" content="Scroll to climb the tower. The price is at the top.">
+<meta property="og:url" content="https://fjamora423-bit.github.io/empire-redesign/">
+<meta property="og:image" content="https://fjamora423-bit.github.io/empire-redesign/media/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A little climber in a red coat jumps between platforms on a snowy tower, next to the words: Type one sentence and get a whole Roblox game.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="A redesign idea for Empire, a Roblox game builder. Not the official site.">
+<link rel="icon" href="media/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="preload" as="script" href="js/world-candy.js">
+</head>
+<body>
+<a class="skip" href="#offer">Skip to the offer</a>
+<div id="world" aria-hidden="true">
+  <img id="still" src="media/candy-day.webp" alt="">
+  <canvas id="view"></canvas>
+  <div id="veil"></div>
+  <div id="pops"></div>
+</div>
+
+<header id="top">
+  <a class="logo" href="#offer">Empire</a>
+  <nav aria-label="Main">
+    <a href="#file">What you get</a>
+    <a href="#yours">Add to your game</a>
+    <a href="#setup">Set it up</a>
+    <a href="#games">Play one</a>
+    <a class="go" href="#price">Get Empire</a>
+  </nav>
+  <button type="button" id="menu">Menu</button>
+</header>
+
+<main id="page">
+
+<section id="offer" data-stop>
+  <div class="hold"><div class="say">
+    <h1>Type one sentence and get a whole Roblox game.</h1>
+    <p class="lead">Empire made this one in under 2 and a half minutes. For $47 a month you can make up to 15 games, finish them in Roblox Studio on your computer and publish them as yours.</p>
+    <form class="ask" data-ask>
+      <label class="sr" for="idea-1">Describe your Roblox game</label>
+      <input id="idea-1" type="text" autocomplete="off" enterkeyhint="go" placeholder="Describe your game">
+      <button type="submit" class="go">Check it free</button>
+    </form>
+    <div class="also"><button type="button" class="pale play" data-play>Play this one</button><p>Already have a game? <a href="#yours">Empire can add to it.</a></p></div>
+  </div></div>
+</section>
+
+<section id="sentence" data-stop>
+  <div class="hold"><div class="say wide">
+    <h2>This sentence is all it took.</h2>
+    <p id="said" class="said"></p>
+    <p id="told" class="told" aria-live="polite"></p>
+    <div class="pick" role="group" aria-label="Which game"></div>
+  </div></div>
+</section>
+
+<section id="shop" data-stop>
+  <div class="hold"><div class="say">
+    <h2>The Robux shop is already built.</h2>
+    <p>This game came with 19 things to sell, from gem packs to stage skips. You add them on Roblox and set the prices. Roblox takes its usual cut, and Empire takes nothing.</p>
+    <figure class="flatpic"><img src="media/file-shop.webp" alt="The shop inside Candy Climb, with gem packs for 49, 99 and 199 Robux" loading="lazy"></figure>
+    <p class="fine">It’s Empire’s own preview with sample numbers.</p>
+  </div></div>
+</section>
+
+<section id="systems" data-stop>
+  <div class="hold"><div class="say">
+    <h2>So is everything behind it.</h2>
+    <p>This file came with 25 systems. That’s over 15,000 lines of script you don’t have to write. <span class="js">Press one to read some of it.</span></p>
+    <ul class="roll" id="roll"><li>Saving</li><li>Leaderboards</li><li>Daily rewards</li><li>Codes</li><li>Trails</li><li>VIP</li><li>Teleports</li><li>Anti-cheat</li></ul>
+    <div id="code" class="code" aria-live="polite"></div>
+  </div></div>
+</section>
+
+<section id="change" data-stop>
+  <div class="hold"><div class="say">
+    <h2>You change it by asking.</h2>
+    <div class="cmds" id="cmds">
+      <button type="button" class="cmd" data-cmd="night"><span>make it night</span></button>
+      <button type="button" class="cmd" data-cmd="rich"><span>pay 10 Candy a stage</span></button>
+      <button type="button" class="cmd" data-cmd="trade"><span>add trading</span></button>
+    </div>
+    <p id="reply" class="told" aria-live="polite">Changes and failed builds don’t use up any of your 15 games. Press one of these to see what Empire did when we asked.</p>
+  </div></div>
+</section>
+
+<section id="yours" data-stop>
+  <div class="hold"><div class="say">
+    <h2>It works on a game you already have.</h2>
+    <p>Empire reads the stages you have open in Studio and makes new ones out of your own pieces. It makes maps and menus you can drop in too. Your scripts stay how you wrote them, and one undo takes the new stages out.</p>
+    <p><button type="button" class="pale" id="again">Drop 4 stages in</button></p>
+    <p class="fine">Shown with Candy Climb’s own stages.</p>
+  </div></div>
+</section>
+
+<section id="file" data-stop>
+  <div class="hold"><div class="say">
+    <h2>You keep the file.</h2>
+    <p>It opens in Roblox Studio with every part and script there to change. If you stop paying, the games you downloaded are still yours.</p>
+    <ul class="tree" id="tree"></ul>
+  </div></div>
+</section>
+
+<section id="games" data-stop>
+  <div class="hold"><div class="show">
+    <h2>People already play games made with Empire.</h2>
+    <div class="reel">
+      <a id="reel-link" class="screen" target="_blank" rel="noopener noreferrer"><video id="reel" muted loop playsinline preload="none"></video><span id="reel-by"></span></a>
+      <ul class="names" id="names"></ul>
+    </div>
+  </div></div>
+</section>
+
+<section id="check" data-stop>
+  <div class="hold"><div class="say">
+    <h2>It tells you no before you pay.</h2>
+    <p>The free check goes through your idea piece by piece. It says what gets built, what comes out different and what it won’t make. Then you decide.</p>
+    <form class="ask" data-ask>
+      <label class="sr" for="idea-2">Describe your Roblox game</label>
+      <input id="idea-2" type="text" autocomplete="off" enterkeyhint="go" placeholder="Describe your game">
+      <button type="submit" class="go">Check it free</button>
+    </form>
+    <p class="or" id="tries">Or try </p>
+  </div></div>
+</section>
+
+<section id="price" data-stop>
+  <div class="hold"><div class="say">
+    <p class="was" id="one">This is one game. Solo gets you up to 15 every month.</p>
+    <h2>Empire is <span id="cost">$47</span> a month.</h2>
+    <div class="plans" id="plans" role="radiogroup" aria-label="Plans"></div>
+    <p id="plan-say" class="plansay"></p>
+    <button type="button" class="go big" id="buy">Get Solo for $47</button>
+    <p id="buy-stop" class="told" role="status"></p>
+    <p class="fine">It renews every month. If you cancel, building stops right then and there’s no refund, but every game you downloaded stays yours.</p>
+  </div></div>
+</section>
+
+<section id="questions" data-stop>
+  <div class="ask-us">
+    <h2>What people ask before they buy</h2>
+    <div id="faq">
+      <details id="free"><summary>What can I do for free?</summary><div><p>You can check any idea, connect the AI app you already use and play the games people have made. Building, changing and downloading a game needs a plan.</p></div></details>
+      <details id="redo"><summary>What if I don’t like what it makes?</summary><div><p>Ask for changes. They don’t use up any of your 15 games, and a build that fails or that you stop doesn’t either. Games you don’t use in a month don’t carry over.</p></div></details>
+      <details id="left"><summary>What’s left for me to do?</summary><div><p>In this game you’d make the 19 shop items on Roblox. 14 link up by name, and 5 passes need an ID pasted in. 4 of those passes don’t give anything until you say what. The Upgrades window came empty, so you’d fill that in too.</p><p>Then playtest it, balance it, make it look like yours and publish it.</p></div></details>
+      <details id="setup"><summary>How do I set it up?</summary><div id="ways"></div></details>
+      <details><summary>Isn’t Roblox’s own connector free?</summary><div><p>Yes, and it’s the better pick for editing scripts you wrote. Empire is for when you want the map, the menus or the whole game made for you.</p><div id="versus"></div></div></details>
+      <details><summary>Who can see what I make?</summary><div><p>New maps start out public, along with the sentence you typed. A paid plan lets you make them private.</p></div></details>
+      <details><summary>Can I sell the 3D models?</summary><div><p>They’re for your games. You can’t sell or share them by themselves.</p></div></details>
+      <details><summary>Will my game make money?</summary><div><p>Nobody can promise that. The shop is built and Empire takes no share, but the players are up to you.</p></div></details>
+      <details><summary>I’m under 18. Can I buy it?</summary><div><p>A parent or guardian has to agree and handle the payment.</p></div></details>
+    </div>
+    <p class="last"><a class="go big" href="#price" id="last-buy">Get Empire for $47 a month</a></p>
+    <p class="fine">This is a private demo. The tower, its platforms, hazards and lamps come straight from the file Empire made. The climber, the snow, the sky and the camera are ours, and so are the colors of the trees and cabins. Nothing you type here gets sent anywhere.</p>
+  </div>
+</section>
+</main>
+
+<div id="bar" hidden>
+  <button type="button" class="pale" data-check>Check an idea free</button>
+  <button type="button" class="go" data-buy>Get Empire, $47 a month</button>
+</div>
+
+<div id="game" hidden role="application" aria-label="Candy Climb. Use the arrow keys or W A S D to run and the space bar to jump. Escape goes back to the page.">
+  <div class="score" aria-hidden="true"><b id="g-stage"></b><b id="g-time"></b><b id="g-candy"></b></div>
+  <p id="g-say" role="status"></p>
+  <button type="button" id="g-out">Back to the page</button>
+  <div class="g-more"><button type="button" class="pale" id="g-night">Make it night</button><button type="button" class="go" id="g-buy">Get Empire, $47 a month</button></div>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <button type="button" id="jump" aria-label="Jump">Jump</button>
+</div>
+
+<p id="note">Redesign idea for Empire. <span>The real site is <a href="https://empmcp.com" target="_blank" rel="noopener">empmcp.com</a></span></p>
+<div id="where" hidden></div>
+<aside id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="panel-title"></aside>
+<p id="toast" role="status" hidden></p>
+<noscript><style>.ask,.or,[data-play],.cmds,#told,#bar,.js{display:none}section .hold{position:static}</style></noscript>
+<script src="js/facts.js"></script>
+<script src="js/games.js"></script>
+<script src="js/check.js"></script>
+<script src="js/tints.js"></script>
+<script src="js/place.js"></script>
+<script src="js/climb.js"></script>
+<script src="js/player.js"></script>
+<script src="js/shop-picture.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
